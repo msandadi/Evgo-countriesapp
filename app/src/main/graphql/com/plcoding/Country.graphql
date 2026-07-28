@@ -1,0 +1,15 @@
+query Country($code: ID!) {
+    country(code: $code) {
+        name
+        code
+        capital
+        emoji
+        currency
+        languages {
+            name
+        }
+        continent {
+            name
+        }
+    }
+}

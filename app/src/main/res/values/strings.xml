@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Countries App</string>
+    <string name="search_countries">Search by country name, capital </string>
+    <string name="capital_format">Capital: %1$s</string>
+    <string name="currency_format">Currency: %1$s</string>
+    <string name="continent_format">Continent: %1$s</string>
+    <string name="languages_format">Languages: %1$s</string>
+    <string name="country_not_found">Country not found</string>
+    <string name="no_countries_found">No countries found</string>
+</resources>
