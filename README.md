@@ -7,7 +7,7 @@ An Android app that fetches countries from the [Countries GraphQL API](https://c
 1. Open the project root in Android Studio (or run headless with the commands below).
 2. Requirements: JDK 11+, Android SDK platform 37 installed, min device/emulator API 24+.
 3. No API key or `local.properties` setup needed — the Countries GraphQL API is public. Apollo codegen runs automatically from the schema checked into `app/src/main/graphql`.
-4. Build/install: `./gradlew installDebug`, or just hit Run in Android Studio.
+4. Build/install: `./gradlew installDebug` and click the app to open, or just hit Run in Android Studio.
 5. Run unit tests: `./gradlew testDebugUnitTest`.
 
 ## Assumptions
